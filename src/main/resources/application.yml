@@ -30,3 +30,22 @@ jwt:
 kakao:
   api:
     base-url: https://kapi.kakao.com
+
+gcp:
+  project-id: helloeva-a5e901
+  storage:
+    bucket: helloeva-a5e901-audio
+  vertex:
+    location: global
+
+ai:
+  gemini:
+    model: gemini-3.1-flash-lite
+  tts:
+    language-code: en-US
+    voice-name: en-US-Wavenet-F
+  pricing:
+    gemini-input-per-million-tokens: 0.25
+    gemini-output-per-million-tokens: 1.50
+    tts-per-million-characters: 4.00
+    stt-per-minute: 0.016
